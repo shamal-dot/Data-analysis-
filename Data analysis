@@ -1,0 +1,32 @@
+#aim: data analysis 
+#coder: Shamal 
+
+import pandas as pd
+Import matplotlib.pyplot as plt
+#Load dataset
+
+df=pd.read_csv("C:\\Users\\student.REDESAV\\Desktop\\255831\\cold_dataset.csv")
+#Inspect data
+print(df.head())
+print(df.dtypes)
+print(df.describe())
+#Data Cleaning
+dfdf.drop_duplicates()
+df["Date'] pd.to_datetime(df['Date'] )
+#Aggregation
+summary-df.groupby('Country') [['Confirmed", "Recovered", "Deaths']].sum()
+print(summary)
+#Plotting
+#Line Plat
+India- df[df['Country'] 'India"]
+plt.plot(india['Date'], india['Confirmed"])
+plt.title("India COVID Trend")
+plt.show()
+#bar plot
+summary.plot(kind='bar')
+plt.title("Country Comparison")
+plt.show()
+#Histogran
+plt.hist(df['Confirmed'])
+plt.title("Distribution of Cases")
+plt.show()
